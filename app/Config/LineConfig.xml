@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="GB2312"?>
+<InLine>
+  <UserSettings Remark="用户配置">
+    <task Name="test" FilePath="C:\Users\Administrator\Desktop\Book1.xlsx" DSheetName="Sheet1" DRange="B4:G11" IsContainTitle="True" FillCols="1;2;3;4;6;" WriteCols="1;2;3;4;5;" ColsWidth="" />
+    <task Name="价格表" FilePath="D:\智能业务表格\产品价格表.xlsx" DSheetName="价格表" DRange="" IsContainTitle="True" FillCols="1;2;3;4;5;6;7;8;10;13;" WriteCols="1;2;3;4;5;6;7;8;9;10;" ColsWidth="" />
+  </UserSettings>
+</InLine>

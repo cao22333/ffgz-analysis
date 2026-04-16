@@ -1,0 +1,59 @@
+Sub Lotex_Main()
+On Error Resume Next
+Dim CurRange As Range
+Dim TotalRange As Range
+Set TotalRange = Workbooks("test.xlsx").Worksheets("Sheet1").Range("B4:B23")
+ 
+For Each CurRange In TotalRange
+If   Instr(CurRange.Value , "顏怡謀") >0  Then 
+CurRange.EntireRow.Copy GetFirstDownBlankRow(Workbooks("test.xlsx").Worksheets("Sheet1").Range("B28"))
+
+Else 
+
+End If
+Next
+End Sub 
+
+Function GetFirstDownBlankCell(ByVal r As Range) As Range
+        '指定单元格下方首个空白单元格
+        On Error Resume Next
+        Dim i As Long
+        Dim rlt As Range
+        Set rlt = r.Cells(1, 1)
+        If IsEmpty(rlt.Offset(1, 0).Value) Then
+            Set rlt = rlt.Offset(1, 0)
+        Else
+            For i = 1 To Rows.Count - rlt.Row - 1
+                If IsEmpty(rlt.Offset(i, 0).Value) Then
+                    Set rlt = rlt.Offset(i, 0)
+                    Exit For
+                End If
+            Next i
+        End If
+        Set GetFirstDownBlankCell = rlt
+    End Function
+    Function GetFirstDownBlankRow(ByVal r As Range) As Range
+        '指定单元格下方的首个空白行
+        'On Error Resume Next
+        Dim i As Long
+        Dim rlt As Range
+        Set rlt = r.Cells(1, 1)
+        If Application.WorksheetFunction.CountA(rlt.Offset(1, 0).EntireRow) = 0 Then
+            Set rlt = rlt.Offset(1, 0).EntireRow
+        Else
+            For i = 1 To Rows.Count - rlt.Row - 1
+                If Application.WorksheetFunction.CountA(rlt.Offset(i, 0).EntireRow) = 0 Then
+                    Set rlt = rlt.Offset(i, 0).EntireRow
+                    Exit For
+                End If
+            Next i
+        End If
+        Set GetFirstDownBlankRow = rlt
+    End Function
+    Function GetSheetLastBlackRow(ByVal ws As Worksheet) As Range
+        '指定表格的最后一个空白行
+        'On Error Resume Next
+        Dim rlt As Range
+        Set rlt = ws.UsedRange.Cells(ws.UsedRange.Rows.Count, 1).Offset(1, 0).EntireRow
+        Set GetSheetLastBlackRow = rlt
+    End Function

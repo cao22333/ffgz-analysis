@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="GB2312"?>
+<InLine>
+  <UserSettings Remark="用户配置">
+    <task Name="价格表" FilePath="D:\智能业务表格\产品价格表.xlsx" DSheetName="价格表" DRange="" IsContainTitle="True" />
+  </UserSettings>
+</InLine>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="GB2312"?>
+<FFCell>
+  <LastEdit refreshed="1" />
+  <FunctionSetting Remark="记录函数配置信息!">
+    <Function Name="插入N行" OrderNo="1" MSO="AdpOutputOperationsTableRemove" RightBar="Top" />
+    <Function Name="区域录入当前日期" OrderNo="2" MSO="ColumnsDialog" RightBar="" />
+    <Function Name="一键设置常用边框" OrderNo="3" MSO="BordersAll" RightBar="" />
+    <Function Name="批量录入文本" OrderNo="4" MSO="MessageOptions" RightBar="" />
+    <Function Name="批量在末尾追加文本" OrderNo="5" MSO="OutlineExpand" RightBar="" />
+    <Function Name="数组每个元素重复N次写入列" OrderNo="6" MSO="CollapseAll" RightBar="" />
+    <Function Name="提取非合并单元格整行" OrderNo="7" MSO="_3DExtrusionDepth288Classic" RightBar="" />
+    <Function Name="单元格引用方式" OrderNo="8" MSO="" RightBar="" />
+    <Function Name="区域求和并复制" OrderNo="9" MSO="_3DExtrusionDepthNoneClassic" RightBar="" />
+    <Function Name="连续相同值的个数统计" OrderNo="10" MSO="_3DExtrusionDepthNoneClassic" RightBar="" />
+    <Function Name="批量删除条件格式" OrderNo="11" MSO="_3DExtrusionDepthNoneClassic" RightBar="" />
+    <Function Name="应用底稿" OrderNo="12" MSO="_3DExtrusionDepthNoneClassic" RightBar="" />
+    <Function Name="只拷贝有公式的单元格到" OrderNo="13" MSO="_3DExtrusionDepthNoneClassic" RightBar="" />
+    <Function Name="根据简称获取全称" OrderNo="14" MSO="_3DExtrusionDepthNoneClassic" RightBar="" />
+    <Function Name="选区反选" OrderNo="1" MSO="AccessReportMore" RightBar="" />
+    <Function Name="选定范围内小于0的单元" OrderNo="2" MSO="_3DExtrusionDepthNoneClassic" RightBar="" />
+    <Function Name="回车后光标向右" OrderNo="3" MSO="ContentControlDropDownList" RightBar="" />
+    <Function Name="回车后光标向下" OrderNo="4" MSO="SlideShowCustom" RightBar="" />
+    <Function Name="定位当前列最后一行下一单元" OrderNo="5" MSO="TableInsertExcel" RightBar="" />
+  </FunctionSetting>
+  <ClassSetting Remark="记录类别配置信息!">
+    <Class Name="个人常用" OrderNo="1" MSO="OpenInfopathForm" />
+    <Class Name="定位引用" OrderNo="2" MSO="AnimationTransitionGallery" />
+  </ClassSetting>
+</FFCell>
